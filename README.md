@@ -1,128 +1,52 @@
 # Dolphin
 
-**Dolphin** é uma interface web inspirada em ambientes aquáticos e no visual Frutiger Aero. O projeto usa React e apresenta animações de peixes e bolhas, cartões com aparência translúcida e uma navegação em formato de bolhas.
+**Dolphin** é um protótipo de interface web em React inspirado em ambientes aquáticos e na estética Frutiger Aero. A experiência combina ilustrações animadas, cartões translúcidos e navegação visual em formato de bolhas.
 
-> Projeto em desenvolvimento: parte da interface ainda usa conteúdo de demonstração.
+> O projeto está em desenvolvimento e ainda contém textos de demonstração.
 
-## Demonstração
+## O que você encontra
 
-Execute o projeto localmente para visualizar a animação e a interface.
-
-```bash
-npm install
-npm run dev
-```
-
-A aplicação fica disponível em `http://localhost:5173` por padrão.
-
-## Funcionalidades
-
-- Fundo aquático com estética Frutiger Aero
-- Peixes animados que mudam de posição aleatoriamente
-- Cartões translúcidos com título e texto
-- Bolhas animadas e navegação visual
-- Layout adaptável para diferentes tamanhos de tela
-- Navegação por rotas com React Router
+- Cenário aquático com peixes e bolhas animados
+- Interface responsiva com cartões translúcidos
+- Páginas inicial e About, com navegação por rotas
+- Componentes de interface reutilizáveis
 
 ## Tecnologias
 
-- [React](https://react.dev/)
-- [Vite](https://vite.dev/)
-- [React Router](https://reactrouter.com/)
-- [styled-components](https://styled-components.com/)
-- [ESLint](https://eslint.org/)
+React, Vite, React Router e styled-components.
 
-## Pré-requisitos
+## Executar localmente
 
-- Node.js 18 ou superior
-- npm
-
-## Como executar
-
-Clone o repositório:
+Requisitos: Node.js 18+ e npm.
 
 ```bash
 git clone https://github.com/Nicolas-rosa/Dolphin.git
 cd Dolphin
-```
-
-Instale as dependências:
-
-```bash
 npm install
-```
-
-Inicie o servidor de desenvolvimento:
-
-```bash
 npm run dev
 ```
 
-## Scripts disponíveis
+Abra o endereço exibido pelo Vite (por padrão, `http://localhost:5173`).
 
-| Comando | Descrição |
+## Scripts
+
+| Comando | Finalidade |
 | --- | --- |
 | `npm run dev` | Inicia o servidor de desenvolvimento |
 | `npm run build` | Gera a versão de produção em `dist/` |
-| `npm run preview` | Serve localmente a versão de produção |
+| `npm run preview` | Visualiza localmente a versão de produção |
 | `npm run lint` | Executa o ESLint |
 
-## Rotas
-
-| Caminho | Página |
-| --- | --- |
-| `/` | Página inicial |
-| `/About` | Página "About" |
-
-## Estrutura do projeto
+## Estrutura principal
 
 ```text
 src/
-├── Components/  # Componentes visuais reutilizáveis
-├── Imgs/        # Ilustrações SVG dos elementos aquáticos
-├── Pages/       # Páginas Home e About
-├── App.jsx      # Configuração das rotas
+├── Components/  # Componentes visuais
+├── Imgs/        # Ilustrações dos elementos aquáticos
+├── Pages/       # Páginas da aplicação
+├── App.jsx      # Rotas
 ├── index.css    # Estilos globais
-└── main.jsx     # Ponto de entrada da aplicação
+└── main.jsx     # Entrada da aplicação
 ```
 
-## Build de produção
-
-Para gerar os arquivos otimizados:
-
-```bash
-npm run build
-```
-
-Para testar a build localmente:
-
-```bash
-npm run preview
-```
-
-Os arquivos gerados ficam na pasta `dist/`.
-
-## Contribuindo
-
-Contribuições são bem-vindas.
-
-1. Faça um fork do projeto.
-2. Crie uma branch para sua alteração:
-
-   ```bash
-   git checkout -b minha-melhoria
-   ```
-
-3. Faça o commit das mudanças:
-
-   ```bash
-   git commit -m "Adiciona minha melhoria"
-   ```
-
-4. Envie a branch:
-
-   ```bash
-   git push origin minha-melhoria
-   ```
-
-5. Abra um Pull Request no repositório.
+Antes de publicar, substitua os textos e conteúdos de demonstração pelos definitivos.
